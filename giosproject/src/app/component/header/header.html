@@ -1,0 +1,43 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand text-danger fw-bold fs-3" routerLink="/home">
+           GGT_ <span class="text-white">rent</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto align-items-center gap-3">
+                
+                <li class="nav-item">
+                    <a routerLink="/home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#renta" class="nav-link">Rent</a>
+                </li>
+
+                
+                <li class="nav-item" id="signup-link">
+                    <a routerLink="/signup" class="nav-link">Sign Up</a>
+                </li>
+                <li class="nav-item" id="login-link">
+                    <a routerLink="/login" class="nav-link">Login</a>
+                </li>
+
+              
+                <li class="nav-item d-none" id="logout-link">
+                    <a href="#" class="nav-link text-danger" (click)="handleLogout($event)">Logout</a>
+                </li>
+                <li class="nav-item d-none" id="profile-link">
+                    <a routerLink="/profile">
+                        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" 
+                             class="prof rounded-circle" width="38" height="38" alt="profile">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

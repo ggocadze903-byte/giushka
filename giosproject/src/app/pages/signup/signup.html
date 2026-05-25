@@ -1,0 +1,21 @@
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-12">
+            <div class="card mt-5">
+                <div class="card-body">
+                    <form #myForm="ngForm" (ngSubmit)="signup(myForm)">
+                        <input type="text" placeholder="First name" class="form-control mb-3" name="firstname" ngModel>
+                        <input type="text" placeholder="Last name" class="form-control mb-3" name="lastname" ngModel>
+                        <input type="tel" placeholder="Phone" class="form-control mb-3" name="phoneNumber" ngModel>
+                        <input type="email" placeholder="Email" class="form-control mb-3" name="email" ngModel>
+                        <input type="password" placeholder="Password" class="form-control mb-3" name="password" ngModel>
+                        <input type="submit" class="btn btn-primary" value="Sign up">
+                    </form>
+                </div>
+                <div class="card-footer">
+                    <p>Have an account? <a routerLink="/signin">Sign in</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
